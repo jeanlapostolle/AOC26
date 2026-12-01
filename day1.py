@@ -1,7 +1,8 @@
 import operator
 from collections import Counter
+from helpers.input import openFile
 
-f = open("test/day1.txt")
+f = openFile("day1.txt", True)
 lines = f.readlines()
 numbers = map(int, lines)
 count = Counter(numbers)
